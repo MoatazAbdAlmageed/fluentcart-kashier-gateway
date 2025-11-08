@@ -1,0 +1,301 @@
+/**
+ * Kashier Payment Gateway - FluentCart Checkout Styles
+ *
+ * @package KashierFluentCart
+ */
+
+/* Payment Info Container */
+.kashier-payment-info {
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.kashier-logo {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.kashier-logo img {
+    max-height: 40px;
+    width: auto;
+}
+
+.kashier-description {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.kashier-description p {
+    margin: 10px 0;
+}
+
+.kashier-description strong {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Payment Methods List */
+.kashier-payment-methods {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.kashier-payment-methods li {
+    padding: 8px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.kashier-payment-methods li:before {
+    content: "✓";
+    color: #00a651;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Security Note */
+.kashier-security-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    background: #e8f5e9;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #2e7d32;
+    margin-top: 15px;
+}
+
+.kashier-security-note .dashicons {
+    color: #2e7d32;
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+/* iFrame Modal */
+.kashier-iframe-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.kashier-iframe-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+}
+
+.kashier-iframe-container {
+    position: relative;
+    z-index: 2;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    width: 90%;
+    max-height: 90vh;
+    overflow: hidden;
+}
+
+.kashier-iframe-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    background: #f9f9f9;
+}
+
+.kashier-iframe-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.kashier-iframe-close {
+    background: none;
+    border: none;
+    font-size: 32px;
+    line-height: 1;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.kashier-iframe-close:hover {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.kashier-iframe-body {
+    padding: 0;
+    overflow: auto;
+}
+
+.kashier-iframe-body iframe {
+    display: block;
+    width: 100%;
+    min-height: 600px;
+    border: none;
+}
+
+/* Error Messages */
+.fluent-cart-alert {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    animation: slideDown 0.3s ease;
+}
+
+.fluent-cart-alert-error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef5350;
+}
+
+.fluent-cart-alert .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading State */
+.kashier-loading {
+    text-align: center;
+    padding: 30px;
+}
+
+.kashier-loading:after {
+    content: "";
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #00a651;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .kashier-iframe-container {
+        width: 95%;
+        max-height: 95vh;
+    }
+
+    .kashier-iframe-header {
+        padding: 15px;
+    }
+
+    .kashier-iframe-header h3 {
+        font-size: 16px;
+    }
+
+    .kashier-iframe-body iframe {
+        min-height: 500px;
+    }
+
+    .kashier-payment-info {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .kashier-payment-methods li {
+        font-size: 13px;
+    }
+
+    .kashier-security-note {
+        font-size: 12px;
+    }
+
+    .kashier-iframe-body iframe {
+        min-height: 400px;
+    }
+}
+
+/* RTL Support */
+[dir="rtl"] .kashier-payment-methods li:before {
+    margin-right: 0;
+    margin-left: 8px;
+}
+
+[dir="rtl"] .kashier-security-note {
+    flex-direction: row-reverse;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .kashier-payment-info {
+        background: #2a2a2a;
+        border-color: #404040;
+    }
+
+    .kashier-description strong {
+        color: #e0e0e0;
+    }
+
+    .kashier-payment-methods li {
+        color: #b0b0b0;
+    }
+
+    .kashier-iframe-container {
+        background: #1e1e1e;
+    }
+
+    .kashier-iframe-header {
+        background: #2a2a2a;
+        border-bottom-color: #404040;
+    }
+
+    .kashier-iframe-header h3 {
+        color: #e0e0e0;
+    }
+}
